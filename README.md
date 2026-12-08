@@ -8,6 +8,8 @@ Hardened Debian VM + Detection Script + Handover Report. A manager can read this
 - detect.py - Brute-Force detection script (Pandas + Numpy)
 - evidence/ - Before / After hardening screenshots
 - Demo Video Link - Given below
+- https://drive.google.com/file/d/18ogsRLclGbTd2qKeTbjYViev68S0MeBk/view?usp=sharing
+
 
 ## 1. Baseline - What Was There Before?
 - VM: Debian, BEFORE-HARDENING state
