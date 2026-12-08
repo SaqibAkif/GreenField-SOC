@@ -1,0 +1,22 @@
+# GreenField Co-op - SOC Handover Report
+Intern: M Saqib Akif
+
+## 1. Baseline
+- VM: Debian, BEFORE-HARDENING
+- Firewall: OFF
+- SSH: Root Login Allowed
+
+## 2. Hardening
+- UFW Firewall ON, only 22, 80, 443 allowed
+- SSH PermitRootLogin no kar diya
+- sudo access fix kiya
+
+## 3. Detection Rule
+Rule: Same IP se 5+ Failed logins = Brute Force Alert
+Script: detect.py
+
+## 4. False-Positive Rate
+Total Alerts: 5
+True: 4
+False: 1
+Rate: 20%
